@@ -1,0 +1,13 @@
+{
+  "github_id": 376268007,
+  "capacity": "corporate",
+  "company": "Polyphony Solutions Ltd",
+  "agreement": "v1",
+  "sha256": "246036464356adabdfe181f09a12e6a2214d4d71aee2e70f60bf1bb06165f53e",
+  "acceptance_pr": null,
+  "status": "proposed",
+  "sponsor_github_id": 198603879,
+  "sponsor_acceptance_pr": 1,
+  "app_id": 6493242,
+  "scope": "Polyphony-owned contributions"
+}
