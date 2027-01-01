@@ -1,0 +1,9 @@
+{
+  "accepting": false,
+  "agreement": "v1",
+  "repositories": [
+    "Polyphony-Solutions/odoo-gl-account-tiles",
+    "Polyphony-Solutions/odoo-revolut-business",
+    "Polyphony-Solutions/odoo-rybbit"
+  ]
+}
