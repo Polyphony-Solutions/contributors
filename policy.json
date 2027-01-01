@@ -1,5 +1,5 @@
 {
-  "accepting": false,
+  "accepting": true,
   "agreement": "v1",
   "repositories": [
     "Polyphony-Solutions/odoo-gl-account-tiles",
